@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dos más dos son cinco · Yusent Chig</title>
+  <meta name="description" content="Notas sobre los capítulos XVII y XVIII de Gödel, Escher, Bach: las versiones de la tesis de Church-Turing, SHRDLU, la historia de la inteligencia artificial y una mente que se equivoca sobre neuronas que no fallan.">
+  <meta property="og:description" content="Notas sobre los capítulos XVII y XVIII de Gödel, Escher, Bach: las versiones de la tesis de Church-Turing, SHRDLU, la historia de la inteligencia artificial y una mente que se equivoca sobre neuronas que no fallan.">
+  <meta name="author" content="Yusent Chig">
+  <meta property="og:site_name" content="Yusent Chig">
+  <meta property="og:title" content="Dos más dos son cinco">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.yusent.com/blog/dos-mas-dos-son-cinco/">
+  <meta property="og:image" content="https://www.yusent.com/assets/images/card.jpg">
+  <meta property="article:published_time" content="2026-12-04">
+  <meta property="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.yusent.com/blog/dos-mas-dos-son-cinco/">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,500;1,300;1,500&family=Inter:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/blog.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-name" href="/">Yusent Chig</a>
+    <nav><a href="/blog/">Blog</a></nav>
+  </header>
+  <main>
+    <article>
+      <header class="post-header">
+        <h1>Dos más dos son cinco</h1>
+        <time datetime="2026-12-04">4 de diciembre de 2026</time>
+      </header>
+      <aside class="series">
+        <p class="kicker">Serie: <a href="/blog/series/geb/">Gödel, Escher, Bach</a></p>
+<p>Coordino un club de lectura en el que estamos leyendo <a
+href="https://www.goodreads.com/book/show/24113.G_del_Escher_Bach"><em>Gödel,
+Escher, Bach</em></a>, de Douglas Hofstadter, y escribo un ensayo por
+cada fragmento que leemos.</p>
+<p>El libro se publicó en 1979 y entrelaza la lógica de Kurt Gödel, los
+grabados de M. C. Escher y la música de J. S. Bach para preguntarse cómo
+puede surgir una mente a partir de piezas que no piensan. Estas notas
+recogen las ideas que me provoca cada lectura, varias de ellas vistas
+desde mi oficio de programador, así que se pueden leer sin haber abierto
+el libro.</p>
+        <p><a href="/blog/series/geb/">Ver todas las notas de la serie</a></p>
+      </aside>
+<p>En el capítulo XVII de <em>Gödel, Escher, Bach</em> hay un dibujo del
+propio Hofstadter que no me he podido sacar de la cabeza. Es el perfil
+de una cabeza humana y, adentro, enorme, se lee 2 + 2 = 5. Si nos
+acercamos, cada trazo de esos números gigantes está hecho de sumas
+diminutas, todas correctas: 3 + 4 = 7, 6 + 6 = 12, 17 + 8 = 25. Al pie
+de la figura se lee: “El cerebro es racional; la mente puede no
+serlo”.</p>
+<p>Una neurona no se equivoca. Si la suma de las señales que le llegan
+rebasa su umbral, dispara; si no, no. No olvida su aritmética ni tiene
+días malos. Y con miles de millones de esas piezas obedientes armamos
+una mente capaz de creer cosas falsas y de dudar media hora entre el
+sándwich de jamón y el de queso. Ninguna neurona está indecisa sobre si
+disparar. La indecisión es un estado del nivel de arriba, sostenido por
+un nivel de abajo que no falla. Hofstadter dice que casi todas las
+confusiones sobre mentes y computadoras vienen de mezclar esos dos
+niveles.</p>
+<p>Esa es la clave de los capítulos XVII y XVIII, que leímos esta vez.
+Si debajo de todo hay reglas que no fallan, ¿de dónde sale lo que
+llamamos intuición, belleza, comprensión? ¿Y podría salir también de una
+máquina?</p>
+<p>El capítulo XVII arranca con un problema que dejó el diálogo
+anterior. El Cangrejo escucha enunciados de teoría de números
+convertidos en música y, guiándose solo por cuáles le parecen bellos,
+separa los verdaderos de los falsos. Acierta siempre, y jura que no sabe
+matemáticas. Eso es imposible. <a
+href="https://es.wikipedia.org/wiki/Alonzo_Church">Alonzo Church</a>
+demostró en 1936 que no existe un método infalible para distinguir lo
+que se puede demostrar en un sistema como <a
+href="/blog/la-sala-de-maquinas/">TNT</a>, de lo que no. <a
+href="https://es.wikipedia.org/wiki/Teorema_de_indefinibilidad_de_Tarski">Tarski</a>
+fue más lejos: la verdad aritmética ni siquiera se puede expresar dentro
+del sistema. Si existiera una fórmula que dijera “este enunciado es
+verdadero”, con el mismo truco de Gödel se podría construir otra que
+dijera de sí misma “soy falsa”. En español, esa frase es un juego de
+sobremesa. Convertida en un enunciado sobre números, sería una
+afirmación acerca de los enteros que es verdadera y falsa a la vez, cosa
+que no puede ocurrir. Es <a
+href="https://es.wikipedia.org/wiki/Paradoja_de_Epim%C3%A9nides">la
+paradoja de Epiménides</a> otra vez.</p>
+<p>Esos teoremas le prohíben algo al Cangrejo, que es un ser vivo y no
+un sistema formal, porque en medio está la <a
+href="https://es.wikipedia.org/wiki/Tesis_de_Church-Turing">tesis de
+Church-Turing</a>. En su forma más común dice que cualquier método que
+una persona siga para clasificar números, siempre que termine y responda
+siempre lo mismo, lo podría seguir también un programa. Es una hipótesis
+sobre cómo funciona nuestra cabeza, y Hofstadter dice que se puede
+preparar como el té: más cargada o más ligera. La versión más tímida
+solo se aplica a los métodos que podemos explicarle a otro con palabras,
+y deja la puerta abierta a un talento especial como el del Cangrejo. La
+más audaz afirma que cualquier proceso mental puede simularse con un
+programa. Entre una y otra hay varias más: la de <a
+href="https://es.wikipedia.org/wiki/Godfrey_Harold_Hardy">Hardy</a>,
+para quien en el fondo todos los matemáticos piensan igual; la
+microscópica, que solo pide que cada neurona pueda simularse; y del otro
+lado, la espiritualista, para la que las máquinas nunca tocarán lo
+interesante, y la de <a
+href="https://es.wikipedia.org/wiki/Theodore_Roszak">Theodore
+Roszak</a>, que Hofstadter resume con malicia: las computadoras son
+ridículas, y la ciencia también.</p>
+<p>Tantas versiones nos obligan a preguntarnos con cuál nos quedamos.
+Hofstadter es honesto al decir que la suya es un acto de fe, y la llama
+fe reduccionista. Pero es la misma fe con la que nadie, hoy, cree que
+digerimos la comida gracias a una “asimilación” mágica y no a la química
+de siempre. Lo que él propone es extender ese sentido común al cerebro:
+creer que funciona de un modo que en principio se puede entender.</p>
+<p>El argumento que más me convenció es el de los calculistas relámpago,
+esas personas que multiplican en su mente números de cien cifras: tardan
+más cuanto más grandes son los números. Si la respuesta les llegara de
+un oráculo, o de una línea directa con Dios, no tendría por qué haber
+demora. Que la haya revela que hay pasos, recorridos a una velocidad
+asombrosa, como un atleta que ejecuta un movimiento complicado sin
+pensarlo. El asombro se muda a lo que un cerebro es capaz de hacer con
+piezas que sí se pueden explicar.</p>
+<p>El asombro también se mudó a las máquinas. La <a
+href="https://en.wikipedia.org/wiki/Ramanujan_machine">Máquina de
+Ramanujan</a>, un conjunto de algoritmos, encuentra fracciones continuas
+para constantes como π y e, el mismo tipo de fórmula que <a
+href="https://es.wikipedia.org/wiki/Srinivasa_Ramanujan">Ramanujan</a>
+sacaba de sus sueños. Y en 2026 los modelos de lenguaje empezaron a <a
+href="https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/">resolver
+problemas de Erdős</a> que llevaban décadas abiertos. Hofstadter se
+preguntaba si el sentido estético de la matemática podría programarse
+algún día. Todavía no lo sabemos, pero la pregunta ya no suena a ciencia
+ficción.</p>
+<p>Pero Hofstadter hace una distinción: la aritmética vive en un mundo
+pequeño y bien cercado. Sus habitantes y sus reglas están definidos, y
+un problema, una vez planteado, está completo. Por eso el nivel alto,
+los pasos de una suma, se puede despegar limpiamente de su soporte y
+montarse en cualquier parte: una calculadora, una computadora, un
+cerebro. El mundo real no es así. Cambiar una bombilla puede obligarnos
+a mover una bolsa de basura, que tira una caja de píldoras, que nos
+obliga a barrer antes de que el perro se las coma. Ningún problema de
+teoría de números nos va a pedir pensar en perros.</p>
+<p>Para pensar el mundo, dice Hofstadter, la mente se parece a un árbol:
+lo que se ve sobre la tierra depende de raíces que no vemos. Su
+conjetura es que el razonamiento deductivo se puede programar en un solo
+nivel, pero la imaginación y la analogía necesitan varias capas debajo,
+procesos que no significan nada por sí mismos y que solo cobran sentido
+por lo que sostienen. Justo ahí, sospecha, nace la creatividad. En <a
+href="/blog/partir-la-realidad/">mis notas sobre los capítulos IX y
+X</a> hablé de las abstracciones con fugas, cuando un detalle de la capa
+de abajo rompe la de arriba. Este capítulo sugiere que en la mente las
+fugas son el material del que está hecha la inteligencia.</p>
+<p>Podríamos armar una red cuyas neuronas se comporten, una por una,
+como las de un cerebro, y que aun así no piense nada. Como una sopa de
+letras: que haya letras no garantiza que floten palabras con sentido. El
+significado sería un accesorio opcional, algo que la evolución fue
+empujando a aparecer. El argumento de Lucas, que <a
+href="/blog/la-ilusion-del-afuera/">comenté en la nota anterior</a>,
+recibe aquí otro golpe. Gödel se aplica al nivel de la maquinaria, donde
+una computadora sí es un sistema formal. Pero la inteligencia, si la
+hay, vive arriba, y arriba un programa puede confundirse, olvidar,
+mezclar conceptos y sostener contradicciones, como nosotros.</p>
+<p>Al final del capítulo, Hofstadter distingue dos clases de forma. La
+sintáctica se puede verificar en un tiempo conocido: saber si una frase
+está bien escrita, si cumple una regla. La semántica no. El significado
+de algo depende de sus conexiones con un número potencialmente infinito
+de otras cosas, y por eso se va revelando con el tiempo. Podemos
+escuchar una pieza durante años antes de sentir que entendimos su
+centro. Una tablilla antigua guarda su significado en parte en la
+arcilla y en parte en la cabeza de los especialistas y en las
+bibliotecas del mundo. En <a href="/blog/el-ejecutivo-y-el-disco/">mi
+nota sobre los capítulos V y VI</a> estuve en desacuerdo con Hofstadter:
+él creía que el significado vive en el mensaje; yo, que lo construye
+quien lo lee. Aquí él mismo concede un punto medio: los significados
+están un poco en la obra y un poco dispersos en el mundo. La belleza es
+todavía más escurridiza, porque cambia con quien mira y con el día en
+que mira. Por eso, explica, en el diálogo la emparejó con la verdad, una
+de las nociones más difíciles de definir de la metamatemática.</p>
+<p>Y cierra con una especulación: cuando escuchamos “esta oración es
+falsa”, el cerebro arma una codificación interna de la frase y luego
+intenta clasificarla como verdadera o falsa. Pero en este caso,
+clasificarla deshace la codificación. Es <a
+href="/blog/el-espejo-de-la-razon/">el tocadiscos del Cangrejo</a>
+intentando tocar el disco hecho para romperlo. Si es así, no le hallamos
+pies ni cabeza a la paradoja porque el cerebro intenta producir dos
+sucesos físicos que no pueden ocurrir a la vez.</p>
+<p>Entre los dos capítulos, Hofstadter pone un diálogo que no inventó.
+Es la transcripción casi íntegra de una conversación real con <a
+href="https://en.wikipedia.org/wiki/SHRDLU">SHRDLU</a>, el programa que
+<a href="https://es.wikipedia.org/wiki/Terry_Winograd">Terry
+Winograd</a> escribió en el MIT hacia 1970. Solo le cambia el marco, y
+el cambio es un guiño: ahora es SHRDLU quien busca a alguien que pruebe
+a un “ser humano recién desarrollado”, el Dr. Rony W. Tigera, que es
+Terry Winograd con las letras revueltas. La usuaria se llama Eta Oin,
+porque <a href="https://en.wikipedia.org/wiki/Etaoin_shrdlu">ETAOIN
+SHRDLU</a> era el orden de las teclas de las linotipias, según la
+frecuencia de las letras en inglés.</p>
+<p>SHRDLU vive en un mundo de juguete: una mesa con bloques, pirámides y
+una caja, que mueve con una mano virtual. Dentro de ese mundo conversa
+con una soltura que todavía sorprende. Entiende a qué apuntan “lo” y
+“ese”. Cuando “encima de” es ambiguo, pregunta. Para obedecer una orden
+la parte en pasos: despejar un bloque, mover otro, apilar. Aprende que
+un “campanario” es una pila de dos cubos verdes y una pirámide, y con
+esa sola definición sabe reconocer uno y construirlo. Si le preguntan
+por qué dejó caer un bloque que nunca soltó, no cae en la trampa: no
+puede explicar algo que no pasó.</p>
+<p>Hay una cadena de porqués. ¿Por qué tomaste esa pirámide? Para
+deshacerme de ella. ¿Por qué? Para despejar el cubo rojo. ¿Por qué? Para
+ponerlo sobre un cubo verde. ¿Por qué? Para apilar tres bloques. ¿Por
+qué? “Porque usted me lo pidió”. Ahí se acaban sus razones: en la
+voluntad de otro. Me pregunté qué pasaría si nos hiciéramos lo mismo,
+como el niño que pregunta “¿por qué?” hasta agotar al adulto. Tarde o
+temprano también llegamos a algo que no elegimos: un hambre, un miedo,
+una crianza.</p>
+<p>Le preguntan si una pirámide puede sostener a otra pirámide, y SHRDLU
+no lo sabe: no ve ningún ejemplo en la mesa y no tiene manera de mirar
+sus propios programas, aunque sean esos programas los que deciden lo que
+puede hacer. Es el tema de los niveles en miniatura: nosotros tampoco
+vemos nuestras neuronas, y descubrimos lo que podemos hacer
+intentándolo.</p>
+<p>El capítulo XVIII es un recorrido por la historia de la inteligencia
+artificial y empieza con <a
+href="https://es.wikipedia.org/wiki/Alan_Turing">Alan Turing</a>. En
+1950 propuso cambiar la pregunta “¿pueden pensar las máquinas?”, que
+según él significaba demasiado poco para discutirla, por un juego: un
+interrogador conversa por escrito con dos interlocutores escondidos y
+tiene que adivinar cuál es la máquina. Es la <a
+href="https://es.wikipedia.org/wiki/Prueba_de_Turing">prueba de
+Turing</a>. En el diálogo de ejemplo que escribió hay un detalle que
+casi nadie nota. El interrogador pide sumar 34 957 y 70 764, y tras una
+pausa de treinta segundos la respuesta es 105 621. Está mal: es 105
+721.</p>
+<p>Si quien responde es una persona, no hay misterio; se equivocó. Si es
+una máquina, hay varias posibilidades: una falla eléctrica que no se va
+a repetir, un error de programación, una travesura del programador, una
+“equivocación honesta” de un programa al que le cuesta pensar en
+abstracto, o una broma de la propia máquina para despistar. Hofstadter
+dice que pensar en lo que Turing quiso insinuar con ese detalle lleva
+directo a los grandes problemas filosóficos de la inteligencia
+artificial, y tiene razón.</p>
+<p>Unas páginas después aparece <a
+href="https://es.wikipedia.org/wiki/ELIZA">ELIZA</a>, el programa de <a
+href="https://es.wikipedia.org/wiki/Joseph_Weizenbaum">Weizenbaum</a>
+que imitaba a un terapeuta devolviendo preguntas. Funcionaba con
+respuestas prefabricadas y un análisis superficial de lo que le
+escribían, y aun así había gente que pedía hablar con él a solas y que
+insistía, contra las explicaciones de su autor, en que la había
+comprendido. Hofstadter se detiene en el letrero “LÁVAME” que aparece en
+los camiones sucios. ¿Quién es ese “me”? ¿El niño que lo escribió, el
+camión, la palabra misma? Leemos un “yo” y buscamos de inmediato a un
+ser consciente a quien atribuírselo.</p>
+<p>Turing ya anticipaba la objeción de <a
+href="https://es.wikipedia.org/wiki/Ada_Lovelace">Lady Lovelace</a>: la
+máquina solo hace lo que sabemos ordenarle. El capítulo le responde con
+un programa de damas que le ganaba a su propio creador, <a
+href="https://es.wikipedia.org/wiki/Arthur_L._Samuel">Arthur Samuel</a>,
+y con una demostración geométrica elegante que encontró un programa de
+Gelernter sin que nadie se la enseñara (aunque Pappus ya la conocía hace
+diecisiete siglos). Para decidir de quién es el mérito, Hofstadter
+propone una regla: si podemos rastrear el hallazgo hasta mecanismos
+simples dentro del programa, la idea estaba latente en el programador.
+Si el rastreo no nos aclara nada, el programa empieza a ser autor, y el
+humano pasa a ser su “metautor”, el autor del autor. Como programador
+conozco la versión doméstica: el código que escribí hace algo que no
+preví. Casi siempre es un bug; a veces, una sorpresa feliz.</p>
+<p>El teorema de Tesler, primo del <a
+href="/blog/la-ilusion-del-afuera/">efecto IA</a>, dice: “IA es todo
+aquello que todavía no ha sido concretado”. En cuanto una máquina logra
+algo, decidimos que eso no era inteligencia. A veces pienso que
+necesitamos que lo humano siga siendo, por definición, lo que todavía no
+se ha explicado.</p>
+<p>La imagen que más me acompañó del capítulo es la de un perro que ve
+su hueso del otro lado de una cerca de alambre, a veinte metros de una
+puerta abierta. Algunos perros se quedan junto a la cerca, ladrando.
+Otros corren hacia la puerta, se alejan del hueso y lo alcanzan. Los dos
+dividen el problema en pasos; la diferencia está en cómo se lo
+representan. Para uno, alejarse del hueso es retroceder. Para el otro,
+en un espacio más abstracto, ir hacia la puerta es acercarse. Hofstadter
+sugiere que todos los problemas son, de algún modo, versiones de este, y
+que los cambios de representación suelen llegar como un destello, no al
+final de un razonamiento lento. Ese destello, dice, probablemente sale
+del corazón de la inteligencia, y su fuente es un secreto que el cerebro
+guarda con celo.</p>
+<p>Me quedé pensando ante cuántas cercas sigo ladrando, sin ver la
+puerta. Y pensé en la <a href="/blog/algo-de-arqueologia/">avispa
+Sphex</a>, que repite su rito una y otra vez sin darse cuenta de que se
+repite, porque notarlo sería dar un paso fuera de su sistema. Hofstadter
+nos devuelve la pregunta: ¿cuántas situaciones se repiten en nuestra
+vida y las resolvemos cada vez de la misma manera torpe, porque nos
+falta perspectiva para ver que son la misma?</p>
+<p>El joven Hofstadter escribió un programa que generaba oraciones al
+azar, primero absurdas y divertidas, luego más pulidas gracias a
+categorías semánticas. Nos pone una lista para que adivinemos cuáles son
+humanas, y las humanas resultan ser frases de una revista de arte
+conceptual, tan opacas como las de la máquina. Concluye que nos
+aburrimos de algo no cuando agotamos su repertorio, sino cuando
+alcanzamos a ver los bordes del espacio en el que se mueve. Su programa
+dejó de sorprenderlo en cuanto vio esos bordes. Una persona, en cambio,
+ocupa un espacio tan complejo que puede seguir sorprendiéndonos toda la
+vida.</p>
+<p>En el mismo capítulo aparece un generador de <a
+href="https://es.wikipedia.org/wiki/K%C5%8Dan">kōans</a> zen que, por un
+error, imprimió “G0025” donde debía ir el nombre de un objeto: el número
+interno con el que el programa guardaba esa información. Hofstadter lo
+celebra como una ventana a un nivel que debía quedar oculto, y lamenta
+que no tengamos ventanas así hacia los niveles inferiores de las mentes
+humanas. Hoy hay investigadores que abren redes neuronales para ver qué
+representan, y lo que encuentran se parece mucho a las “nubes” de
+actividad con las que Hofstadter imaginaba los símbolos del cerebro: los
+conceptos viven <a
+href="https://transformer-circuits.pub/2023/monosemantic-features/">repartidos
+en combinaciones de muchas neuronas</a>.</p>
+<p>Hofstadter admiraba SHRDLU, un programa transparente, hecho de
+procedimientos que se podían leer línea por línea. La inteligencia
+artificial que llegó después se parece más a lo que él conjeturaba para
+la mente: capas de abajo sin interpretación directa, que solo cobran
+sentido por lo que sostienen arriba. En 2024 se <a
+href="https://news.berkeley.edu/2024/10/02/researchers-simulate-an-entire-fly-brain-on-a-laptop-is-a-human-brain-next/">simuló
+en una laptop el cerebro completo de una mosca</a>, casi ciento cuarenta
+mil neuronas, y la simulación predijo con bastante acierto qué neuronas
+se activan ante ciertos estímulos. Es la versión microscópica de la
+tesis de Church-Turing. Y el propio Hofstadter, que durante décadas
+creyó que algo parecido a una mente humana tardaría siglos, <a
+href="https://www.lesswrong.com/posts/kAmgdEjq2eYQkB5PP/douglas-hofstadter-changes-his-mind-on-deep-learning-and-ai">contó
+en 2023</a> que los modelos de lenguaje lo habían sacudido, y que
+reforzaban la idea de que la creatividad humana sale del hardware del
+cerebro.</p>
+<p>Lo que no va a cambiar es el límite del Cangrejo. Ningún método, lo
+siga una mente de carne o una de silicio, va a separar con certeza total
+lo verdadero de lo falso en la aritmética. Eso es un teorema, y los
+teoremas no envejecen.</p>
+<p>Vuelvo al dibujo de la cabeza: miles de sumas correctas formando una
+sola afirmación equivocada. Yo lo leo como una celebración. Para
+equivocarse, para imaginar, para ver una puerta donde otros ven una
+cerca, hace falta algo que flote por encima de las reglas sin romperlas.
+Ese algo, en nosotros, descansa sobre neuronas que nunca fallan, y aun
+así puede pensar que dos más dos son cinco.</p>
+      <nav class="series-nav" aria-label="Gödel, Escher, Bach">
+        <a rel="prev" href="/blog/la-ilusion-del-afuera/"><span>Anterior</span>La ilusión del afuera</a>
+      </nav>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <a href="/blog/">← Todas las publicaciones</a>
+  </footer>
+</body>
+</html>
